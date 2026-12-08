@@ -1,0 +1,8 @@
+frames/
+probe/
+probe-sheet.jpg
+audio.wav
+still-*.png
+build.log
+push-commit.txt
+__pycache__/
